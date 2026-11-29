@@ -3,6 +3,5 @@ numpyなどの基本的な数値計算ライブラリを用いて，衛星の回
 
 下記コマンドでインストールできます。
 
-```bash
 pip install numpy
 pip install panda3d
