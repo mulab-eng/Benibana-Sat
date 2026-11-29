@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人工衛星の姿勢制御</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #0066cc;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #0066cc;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #333;
+            margin-left: 20px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin: 15px 0;
+            margin-left: 20px;
+        }
+        .note {
+            background-color: #f0f8ff;
+            padding: 10px 15px;
+            border-left: 4px solid #0066cc;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>人工衛星の姿勢制御</h1>
+        
+        <section class="section">
+            <h2>基礎理論</h2>
+            <ul>
+                <li>
+                    <h3><a href="./概説/概説.md" target="_blank" rel="noopener noreferrer">概説</a></h3>
+                </li>
+                <li>
+                    <h3>講義資料</h3>
+                    <ul>
+                        <li>
+                            <h3><a href="DX技術社会実装特論.pdf" target="_blank" rel="noopener noreferrer">DX技術社会実装特論.pdf・・・オイラーの運動方程式の解説</a></h3>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <h3>PDF資料</h3>
+                    <ul>
+                        <li>
+                            <h3><a href="クォータニオンと回転行列.pdf" target="_blank" rel="noopener noreferrer">クォータニオンと回転行列</a></h3>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Python によるシミュレーション</h2>
+            <ul>
+                <li>
+                    <h3><a href="./python/Python.md" target="_blank" rel="noopener noreferrer">Pythonのライブラリインストール</a></h3>
+                </li>
+                <li>
+                    <h3><a href="./python/python_simulation.md" target="_blank" rel="noopener noreferrer">Pythonのプログラム</a></h3>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>C言語による制御プログラムとシミュレーション</h2>
+            <ul>
+                <li>
+                    <h3><a href="C言語による3次元CGのための環境設定.pdf" target="_blank" rel="noopener noreferrer">開発環境（PDF）</a></h3>
+                </li>
+                <li>
+                    <h3><a href="C言語によるシミュレーション.md" target="_blank" rel="noopener noreferrer">C言語による制御プログラム</a></h3>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>めーかーずフェスタ出展用ゲーム</h2>
+            <ul>
+                <li>
+                    <h3><a href="https://github.com/mulab-eng/Benibana-Sat-Game" target="_blank" rel="noopener noreferrer">https://github.com/mulab-eng/Benibana-Sat-Game</a></h3>
+                    <div class="note">ゲームのソースコードは上記のGitHubにあります。</div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>3年生エンジニアリング創成</h2>
+            <ul>
+                <li>
+                    <h3><a href="./3年生エンジニアリング創成/3年生エンジニアリング創成.md">エンジニアリング創成</a></h3>
+                </li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
