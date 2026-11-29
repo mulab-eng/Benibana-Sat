@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人工衛星のシミュレーション</title>
+  <style>
+    body {
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      color: #222;
+      font-family: system-ui, sans-serif;
+      line-height: 1.8;
+    }
+    h1, h2 { line-height: 1.4; }
+    .math-display { overflow-x: auto; }
+  </style>
+  <script>
+    MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+  <main>
+    <h2>人工衛星のシミュレーション</h2>
+    <div class="math-display">
+      \[
+      J\dot{\omega}(t)=J\omega(t) \times \omega(t) + \tau(t)
+      \]
+      \[
+      \dot{R}(t)=R(t)\omega^{\times}(t)
+      \]
+    </div>
+    <p>という２つの式を使ってシミュレーションします．<br>
+      トルク \(\tau\) を与えれば衛星は回転し．\(\omega\) が時間とともに変化します．その変化に応じて姿勢を表す回転行列 \(R\) も時間とともに変化します．</p>
+
+    <p><a href="./eng03.py">eng03.py</a></p>
+    <p><a href="./eng04.py">eng04.py</a></p>
+    <p><a href="./eng05.py">eng05.py</a></p>
+
+    <h2>慣性テンソルを実験で求める</h2>
+    <ul>
+      <li>重心位置の測定</li>
+      <li>慣性テンソルの測定</li>
+    </ul>
+  </main>
+</body>
+</html>
