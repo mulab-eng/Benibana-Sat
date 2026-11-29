@@ -1,7 +1,7 @@
 # 人工衛星の姿勢制御
 
 - ## 基礎理論
-    - ### <a href="./概説/概説.md" target="_blank" rel="noopener noreferrer">概説</a>
+    - ### <a href="./概説/概説.md" target="_blank" rel="noopener noreferrer">概説（古いです）</a>
 
     - ### 講義資料
         - ### <a href="DX技術社会実装特論.pdf" target="_blank" rel="noopener noreferrer">DX技術社会実装特論.pdf・・・オイラーの運動方程式の解説</a>
